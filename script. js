@@ -1,0 +1,50 @@
+// The inputs
+
+const login_btn = document.querySelector('button');
+const nameInput = document.getElementById('IdName');
+const passInput = document.getElementById('IdPass');
+
+// The spins
+
+const nameSpn = document.getElementById('nameEror');
+const passSpn = document.getElementById('passEror');
+
+//Click
+
+login_btn.addEventListener('click', () => {
+
+  nameSpn.innerText = "";
+	passSpn.innerText = "";
+
+  if(nameInput.value === ""){
+    nameSpn.innerText = "Please Enter Your Name";
+    nameSpn.style.color = "red";
+    nameInput.style.border = " 1.5px solid red";
+  }
+  if(passInput.value === ""){
+    passSpn.innerText = " Please Enter Your Password";
+    passSpn.style.color = "red";
+    passInput.style.border = " 1.5px solid red ";
+  }
+  
+} );
+
+//Reset
+
+nameInput.addEventListener('input', () => {
+
+  if (nameInput !== "" ){
+    nameSpn.innerText = "";
+    nameInput.style.border = "1.5px solid #ccc";
+  }
+  if(passInput !== ""){
+    passSpn.innerText = "";
+    passInput.style.border = "1.5px solid #ccc";
+  }
+
+  
+});
+window.addEventListener('load', () => {
+    document.body.classList.add('show-page');
+});
+ 
