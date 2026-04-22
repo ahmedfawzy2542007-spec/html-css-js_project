@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="eng">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booleans</title>
+  </head>
+  <body>
+    
+			<h1 class="go">Hello bro</h1>
+    <div>
+  		<lable for="IdName" class="go">Name</lable>
+			<br>
+  			<input class="ClName" id="IdName" type="text">
+      <span id="nameEror" class="Cl"></span>
+  		<br> 
+    <div>
+      <br>
+    <div>
+  		<lable for="IdPass" class="go">Password</lable>
+  		<br>
+  			<input class="ClPass" id="IdPass" type="password">
+      <span id="passEror" class="Cl"></span>
+  		<br>
+    <div>
+      <br>
+  		<button>Log In</button>
+  		<a href="" class="sa" >forget a password? </a>
+	
+
+    
+    <script src="./script.js"></script>
+  </body>
+</html>
