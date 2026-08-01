@@ -11,9 +11,9 @@ const passSpn = document.getElementById('passEror');
 
 //Click
 
-login_btn.addEventListener('click', () => {
-
-  nameSpn.innerText = "";
+login_btn.addEventListener('click', (e) => {
+    e.preventDefault();
+    nameSpn.innerText = "";
 	passSpn.innerText = "";
 
   if(nameInput.value === ""){
@@ -43,8 +43,5 @@ nameInput.addEventListener('input', () => {
   }
 
   
-});
-window.addEventListener('load', () => {
-    document.body.classList.add('show-page');
-});
+}};
  
